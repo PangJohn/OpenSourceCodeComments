@@ -1,0 +1,2 @@
+set(livox_ros_driver_MESSAGE_FILES "/home/byh/Projects/slam_in_autonomous_driving/thirdparty/livox_ros_driver/msg/CustomPoint.msg;/home/byh/Projects/slam_in_autonomous_driving/thirdparty/livox_ros_driver/msg/CustomMsg.msg")
+set(livox_ros_driver_SERVICE_FILES "")

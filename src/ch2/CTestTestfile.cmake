@@ -1,0 +1,6 @@
+# CMake generated Testfile for 
+# Source directory: /home/byh/Projects/slam_in_autonomous_driving/src/ch2
+# Build directory: /home/byh/Projects/slam_in_autonomous_driving/src/ch2
+# 
+# This file includes the relevant testing commands required for 
+# testing this directory and lists subdirectories to be tested as well.

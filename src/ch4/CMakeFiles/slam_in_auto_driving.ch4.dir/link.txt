@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -w  -O2 -g -ggdb -w   -shared -Wl,-soname,libslam_in_auto_driving.ch4.so -o ../../lib/libslam_in_auto_driving.ch4.so CMakeFiles/slam_in_auto_driving.ch4.dir/gins_pre_integ.cc.o CMakeFiles/slam_in_auto_driving.ch4.dir/imu_preintegration.cc.o CMakeFiles/slam_in_auto_driving.ch4.dir/g2o_types.cc.o 

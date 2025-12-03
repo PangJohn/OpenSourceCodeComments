@@ -1,0 +1,52 @@
+# The set of languages for which implicit dependencies are needed:
+set(CMAKE_DEPENDS_LANGUAGES
+  "CXX"
+  )
+# The set of files for implicit dependencies of each language:
+set(CMAKE_DEPENDS_CHECK_CXX
+  "/home/byh/Projects/slam_in_autonomous_driving/src/ch4/g2o_types.cc" "/home/byh/Projects/slam_in_autonomous_driving/src/ch4/CMakeFiles/slam_in_auto_driving.ch4.dir/g2o_types.cc.o"
+  "/home/byh/Projects/slam_in_autonomous_driving/src/ch4/gins_pre_integ.cc" "/home/byh/Projects/slam_in_autonomous_driving/src/ch4/CMakeFiles/slam_in_auto_driving.ch4.dir/gins_pre_integ.cc.o"
+  "/home/byh/Projects/slam_in_autonomous_driving/src/ch4/imu_preintegration.cc" "/home/byh/Projects/slam_in_autonomous_driving/src/ch4/CMakeFiles/slam_in_auto_driving.ch4.dir/imu_preintegration.cc.o"
+  )
+set(CMAKE_CXX_COMPILER_ID "GNU")
+
+# Preprocessor definitions for this target.
+set(CMAKE_TARGET_DEFINITIONS_CXX
+  "CATKIN_ENABLE_TESTING=0"
+  "ROSCONSOLE_BACKEND_LOG4CXX"
+  "ROS_BUILD_SHARED_LIBS=1"
+  "ROS_PACKAGE_NAME=\"slam_in_auto_driving\""
+  "qh_QHpointer"
+  "slam_in_auto_driving_ch4_EXPORTS"
+  "vtkRenderingContext2D_AUTOINIT=1(vtkRenderingContextOpenGL2)"
+  "vtkRenderingCore_AUTOINIT=3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)"
+  )
+
+# The include file search paths:
+set(CMAKE_CXX_TARGET_INCLUDE_PATH
+  "devel/include"
+  "/usr/include/eigen3"
+  "thirdparty/sophus"
+  "/usr/include/suitesparse"
+  "/usr/include/vtk-7.1"
+  "/usr/include/freetype2"
+  "/usr/include/pcl-1.10"
+  "/usr/include/ni"
+  "/usr/include/openni2"
+  "/usr/include/opencv4"
+  "thirdparty/g2o"
+  "/opt/ros/noetic/include"
+  "/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp"
+  "thirdparty"
+  "thirdparty/velodyne/include"
+  "src"
+  "."
+  "build/devel/include"
+  )
+
+# Targets to which this target links.
+set(CMAKE_TARGET_LINKED_INFO_FILES
+  )
+
+# Fortran module output directory.
+set(CMAKE_Fortran_TARGET_MODULE_DIR "")

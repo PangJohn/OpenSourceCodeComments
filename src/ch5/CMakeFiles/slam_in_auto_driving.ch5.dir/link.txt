@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -w  -O2 -g -ggdb -w   -shared -Wl,-soname,libslam_in_auto_driving.ch5.so -o ../../lib/libslam_in_auto_driving.ch5.so CMakeFiles/slam_in_auto_driving.ch5.dir/bfnn.cc.o CMakeFiles/slam_in_auto_driving.ch5.dir/kdtree.cc.o CMakeFiles/slam_in_auto_driving.ch5.dir/octo_tree.cc.o  -ltbb 
